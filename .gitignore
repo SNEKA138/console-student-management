@@ -1,0 +1,7 @@
+*.class
+*.csv
+*.csv.xlsx
+~$*.xlsx
+.idea/
+.vscode/
+.DS_Store
